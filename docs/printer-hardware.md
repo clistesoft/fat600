@@ -26,3 +26,9 @@ Electrical plan: [[power-and-safety-plan]].
 
 ## Probe decision (2026-12-18)
 User owns both a Tap and a BTT Eddy Duo (CAN, toolhead). Plan: use **Eddy for everything** (homing, z-offset, bed mesh); Tap kept as spare. Reason: Klipper's `[probe]` and `[probe_eddy_current]` both claim the `probe` object (confirmed in Klipper source, probe_eddy_current.py add_object("probe")). User will revisit once the Octopus is back on USB. Calibrate Eddy hot on the 8 mm aluminium bed (`PROBE_EDDY_CURRENT_CALIBRATE`).
+
+## Z1 motor test notes (2026-12-24)
+- Motor test is `manual_stepper z1` on the MOTOR5 socket (step PC13, dir PF0, enable !PF1, cs PE4). The MOTOR7 socket (PE6, PA14, !PE0, PD3) gave the same driver reading earlier.
+- RMCS-1020 coil pairs found by the shaft-brake test are BLU-GRN and RED-YLW, which disagrees with the datasheet drawing (BLU-YLW, GRN-RED). The RMCS-1024 follows the datasheet pairs.
+- TMC5160 open-load flags (`ola`, `olb`) at standstill are unreliable here: they showed on the working 1020 at rest and cleared after a move. Judge by whether the shaft moves.
+- An older Rhino motor or cable gave a repeatable short-to-supply on phase B (`s2vsb`); a different motor on the same driver did not.
