@@ -5,3 +5,4 @@
 - [Power and safety plan](power-and-safety-plan.md) — auto-shutdown, contactor, SSR, wire sizes; chosen vs suggested
 - [Wiring layout](wiring-layout.md) — top/bottom split, wire sizes, mains-sense wiring
 - [Print resume plan](print-resume-plan.md) — power-loss recovery approach, gantry sag
+- [Z drive mod](z-drive-mod.md) — double gear ratio Z (movable pulley), config change, BOM, open items

@@ -13,3 +13,5 @@ State as of 2026-12-17. Idea stage, no macros written or tested.
 - Gantry may sag unpowered. Options: higher two-stage Z reduction (needs detent torque measurement and gantry weight), brake motors. Power-off drop test at all four corners decides how automatic resume can be.
 
 Related: [wiring-layout](wiring-layout.md), [printer-hardware](printer-hardware.md).
+
+Z drive: [z-drive-mod](z-drive-mod.md).
