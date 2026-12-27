@@ -17,3 +17,5 @@ State as of 2026-12-17:
 - Boot splash: Plymouth theme `nowhere3d` (white, Nowhere 3D logo), GRUB hidden with timeout 0, initramfs MODULES=dep (backup *.bak-full). Drop-ins make HelixScreen run `plymouth quit` itself; plymouth-quit and quit-wait run /bin/true. Working.
 
 Hardware: [printer-hardware](printer-hardware.md).
+
+- 2026-12-27: klipper_tmc_autotune installed at ~/klipper_tmc_autotune (symlinks into Klipper, no moonraker update_manager entry); XY and Z autotune sections in printer.cfg.
