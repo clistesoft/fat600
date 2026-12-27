@@ -47,7 +47,7 @@ Gantry is a Monolith CNC gantry (LDO kit manual says the kits are meant for 250-
 - Each motor's direction must be buzz-tested, then a real X and a real Y move checked for axis and direction. Monolith home order: Y before X (gantry-side X endstop on the Y extrusion).
 
 ## XY manual steppers written (2026-12-27)
-`config/printer.cfg` has `manual_stepper` x (MOTOR3, rear-left), x1 (MOTOR0, front-right), y (MOTOR2, rear-right), y1 (MOTOR1, front-left) with TMC5160T Pro sections commented out until the drivers are fitted. They become stepper_x, x1, y, y1 at the corexy conversion. Directions untested. Pins from Klipper's Octopus Pro v1.1 sample (MOTOR3: PG4, PC1, !PA2, cs PC7).
+`config/printer.cfg` has `manual_stepper` x (MOTOR3, rear-left), x1 (MOTOR0, front-right), y (MOTOR2, rear-right), y1 (MOTOR1, front-left) with TMC5160T Pro sections commented out until the drivers are fitted. They become stepper_x, x1, y, y1 at the corexy conversion. Bench-tested 2026-12-27 without belts: all four turn CW (seen from above) on a positive move, no driver faults, so each belt pair matches. +X / +Y to be checked with belts on. Pins from Klipper's Octopus Pro v1.1 sample (MOTOR3: PG4, PC1, !PA2, cs PC7).
 
 ## Gantry motors (photo, 2026-12-27)
 All four AWD gantry motors are **LDO-42STH48-2804AH(S55) "Super Power HT"** (NEMA17, 1.8 degree, 48 mm body). The klipper_tmc_autotune database has `ldo-42sth48-2804ah`: 0.7 ohm, 0.6 mH, 0.42 N*m holding torque, 2.8 A max. Units there are N*m, matching the Rhino conversion (7 kg*cm = 0.69 N*m). Starting `run_current` for the XY drivers is 1.0 A (TMC5160T Pro is rated 3.1 A RMS); raise gradually with cooling.
