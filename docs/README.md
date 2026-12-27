@@ -7,3 +7,4 @@
 - [Print resume plan](print-resume-plan.md) — power-loss recovery approach, gantry sag
 - [Z drive mod](z-drive-mod.md) — double gear ratio Z (movable pulley), config change, BOM, open items
 - [Motor test limit](feedback-motor-tests.md) — keep test moves to 5 mm or less
+- [EBB36 over CAN](ebb36-can.md) — wiring, flashing, can0 setup, UUIDs

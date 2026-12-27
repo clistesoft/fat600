@@ -12,8 +12,8 @@ State as of 2026-12-17:
 
 - HP t430 Thin Client (AMI BIOS N41 v01.06), Debian 12, IP 192.168.1.38 (Wi-Fi wlp2s0, has dropped off the network several times). SSH user `klipper`; ask the user for the password (not stored here).
 - Installed via KIAUH (~/kiauh): Klipper, Moonraker, Mainsail (port 80). HelixScreen 1.1.3 (~/helixscreen) is the touchscreen UI, chosen over KlipperScreen (~/KlipperScreen is an unused leftover clone).
-- Octopus flashed over DFU with USB-serial Klipper (25 MHz, no bootloader, USB PA11/PA12). The EBB36 needs it reflashed as USB-to-CAN bridge (not done). Board has not been detected on USB since the t430 rebooted on 2026-12-15.
-- printer.cfg is only a stub (mcu + kinematics none).
+- Octopus flashed 2026-12-27 as USB-to-CAN bridge (25 MHz, no bootloader, USB PA11/PA12, CAN PD0/PD1, 1 Mbit), canbus_uuid 84349ed82a19; can0 set in /etc/network/interfaces.d/can0; Klipper reports ready. EBB36 V1.2 flashed with CAN firmware, canbus_uuid 2d224355be3f, connected 2026-12-27 (extruder not yet enabled). Old USB-serial firmware and config backed up in ~/fw-backup.
+- printer.cfg on the host is copied from config/printer.cfg in the repo.
 - Boot splash: Plymouth theme `nowhere3d` (white, Nowhere 3D logo), GRUB hidden with timeout 0, initramfs MODULES=dep (backup *.bak-full). Drop-ins make HelixScreen run `plymouth quit` itself; plymouth-quit and quit-wait run /bin/true. Working.
 
 Hardware: [printer-hardware](printer-hardware.md).
