@@ -37,7 +37,7 @@ User owns both a Tap and a BTT Eddy Duo (CAN, toolhead). Plan: use **Eddy for ev
 - **Z drivers:** the four Z sockets (z0 MOTOR4, z1 MOTOR5, z2 MOTOR6, z3 MOTOR7) now use generic TMC5160A-WA modules (sense resistors R075 = 0.075 ohm, small pink heatsink, no printed voltage rating), run from the board's **24 V** with the voltage jumper on VIN. Config uses `sense_resistor: 0.075`.
 - **AWD gantry (planned):** four TMC5160T Pro drivers on the 48 V motor supply (HV-VM jumper left) for the four XY motors: front-right = MOTOR0, front-left = MOTOR1, rear-right = MOTOR2 (connector 2_1 of the parallel pair), rear-left = MOTOR3. Which diagonal pair is `stepper_x`/`stepper_x1` versus `stepper_y`/`stepper_y1` is not decided yet.
 - **TMC5160T Pro V1.0 (verified on BTT's wiki 2026-12-27):** sense resistance **0.075 ohm** (factory resistors, keep them), motor supply VM 8-56 V, 3.1 A RMS, SPI. The 0.022 value used in early tests was wrong (that is the T Plus). Early Z tests with the T Pro therefore ran at about 0.23 A real current instead of 0.8 A.
-- **Cooling (changed 2026-12-27):** motherboard fan moved from FAN7 to **FAN5** (PD15), `output_pin board_fan` at 60% always on while Klipper runs.
+- **Cooling (changed 2026-12-27):** motherboard fan moved from FAN7 to **FAN5** (PD15), `output_pin board_fan` at 75% always on while Klipper runs.
 - 48 V drivers ran hot at idle in earlier tests; moving the Z drivers to 24 V was partly to cut that.
 
 ## AWD motor-to-axis mapping (2026-12-27, from the Monolith V2 manual p.100 belt diagrams)
