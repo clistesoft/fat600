@@ -57,3 +57,9 @@ Reboot, then:
 - Hotend and EBB36 temperatures read room temperature.
 - `M106 S128` spins the part fan.
 - Heat to 50 C: hotend fan starts.
+
+## Pinout
+
+EBB36 CAN V1.1/V1.2, from the [BTT EBB repo](https://github.com/bigtreetech/EBB).
+
+![EBB36 pinout](ebb36-v1.2-pinout.png)
