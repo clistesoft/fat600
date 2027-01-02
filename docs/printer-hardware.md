@@ -10,7 +10,7 @@ metadata:
 
 Stated by the user (as of 2026-12-17):
 
-- Voron 2.4r2, flying gantry, CoreXY. Build volume 610x610x600 mm.
+- Voron 2.4r2, flying gantry, CoreXY. Frame built for 610x610x600 mm; usable XY with the Monolith AWD CNC gantry is 600x610 mm.
 - Bed: 600x600 mm aluminium, 8 mm thick; 550x550 mm silicone heater, 1200 W, 220 V AC.
 - Board: BTT Octopus Pro (STM32H723). Drivers: TMC5160T Pro (need SPI jumpers).
 - Toolhead: BTT EBB36 (CAN), ~100 W hotend heater, dual 5010 fans.
