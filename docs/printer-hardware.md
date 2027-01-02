@@ -54,3 +54,6 @@ All four AWD gantry motors are **LDO-42STH48-2804AH(S55) "Super Power HT"** (NEM
 
 ## CoreXY config (2026-12-27)
 `config/printer.cfg` is now `kinematics: corexy` with stepper_x/x1/y/y1/z..z3 (no more manual_stepper). Endstops are placeholders (X PG6, Y PG9, Z PG10, all read triggered when unconnected). Motor directions with belts, Z corner mapping, travel limits, Eddy probe and QGL are still open.
+
+## XY mapping corrected (2027-01-02)
+Belts-on test: +X went right but +Y went front, so the X and Y motors were swapped in `config/motion-xy.cfg`: `stepper_x` = MOTOR2 (rear-right), `stepper_x1` = MOTOR1 (front-left), `stepper_y` = MOTOR3 (rear-left), `stepper_y1` = MOTOR0 (front-right). Directions unchanged. Retest passed: +X goes right, +Y goes back.
