@@ -28,6 +28,7 @@ Fit the VUSB jumper, hold BOOT, tap RESET, release BOOT.
     make KCONFIG_CONFIG=config.ebb36 menuconfig
 
 STM32G0B1, no bootloader, 8 MHz crystal, "CAN bus (on PB0/PB1)", speed 1000000.
+Enable extra low-level options and set the startup GPIO pins to `!PB9`, otherwise the part fan runs at 100% until Klipper connects.
 
     make KCONFIG_CONFIG=config.ebb36 clean
     make KCONFIG_CONFIG=config.ebb36
