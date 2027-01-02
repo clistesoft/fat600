@@ -27,3 +27,6 @@ Optional: lower `horizontal_move_z` to about 10 in `[quad_gantry_level]` and `[b
 - Not verified that the mod's belt geometry and part sizes suit a 600 mm build. Check belt length.
 - [printer-hardware](printer-hardware.md): `config/printer.cfg` has a test `manual_stepper z1` on MOTOR5 with `rotation_distance: 40` and `gear_ratio: 8:1` as the README says (set 2026-12-22). Verify against the real tooth counts before building the Z axis; if stock is 80:16 the doubled value is 160:16.
 - Still worth measuring: gantry weight and motor detent torque, see [print-resume-plan](print-resume-plan.md).
+
+## Gear ratio set (2027-01-02)
+User reports stock Voron Z (80T) plus the mod. Config is `gear_ratio: 80:16, 2:1` (10:1), assuming a 16T motor pulley. The 8:1 above was wrong. Ruler check: 5 mm commanded rose 5 mm, so 10:1 is confirmed.
